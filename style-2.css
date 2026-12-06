@@ -1,0 +1,62 @@
+/* 2. Menghilangkan header (Tulisan "Top Chat") dan kolom ketik pesan */
+/* Sembunyikan elemen yang tidak diperlukan */
+yt-live-chat-mode-change-message-renderer,
+yt-live-chat-viewer-engagement-message-renderer,
+yt-live-chat-restricted-participation-renderer,
+yt-live-chat-banner-manager,
+yt-live-chat-action-panel-renderer,
+yt-live-chat-renderer #action-panel,
+yt-reaction-control-panel-overlay,
+yt-reaction-control-panel-overlay-view-model,
+yt-reaction-control-panel-view-model,
+yt-live-chat-viewer-engagement-message-renderer,
+yt-live-chat-ticker-renderer,
+yt-live-chat-text-message-renderer[is-deleted],
+yt-live-chat-legacy-paid-message-renderer[is-deleted],
+yt-live-chat-header-renderer,
+yt-live-chat-moderation-message-renderer,
+yt-live-chat-message-renderer,
+yt-live-chat-message-input-renderer,
+yt-live-chat-text-message-renderer #author-photo,
+yt-live-chat-paid-message-renderer #author-photo,
+yt-live-chat-legacy-paid-message-renderer #author-photo {
+    display: none !important;
+}
+
+yt-img-shadow,#chat-badges{
+    display: none;
+}
+body,yt-live-chat-item-list-renderer{
+    background-color: brown;
+    display: block;
+}
+
+yt-live-chat-text-message-renderer{
+    /* border: 2px solid red; */
+    display: block;
+}
+
+#content {
+    color: wheat !important;
+}
+
+#content #author-name{
+    background-color: #0B132B;
+    padding: 8px 0px 2px 7px !important;
+    width: 100% !important;
+    border: 2px solid  red;
+    color: wheat !important;
+}
+#content #message{
+    background-color: #1C2541;
+    padding: 2px 0px 7px 7px;
+    border-bottom-left-radius: 7px;
+    border-bottom-right-radius: 7px;
+    width: 100% !important;
+
+}
+
+#content #author-name, #content #message{
+    display: block;
+}
+

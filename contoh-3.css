@@ -1,0 +1,47 @@
+/* 2. Menghilangkan header (Tulisan "Top Chat") dan kolom ketik pesan */
+/* Sembunyikan elemen yang tidak diperlukan */
+yt-live-chat-mode-change-message-renderer,
+yt-live-chat-viewer-engagement-message-renderer,
+yt-live-chat-restricted-participation-renderer,
+yt-live-chat-banner-manager,
+yt-live-chat-action-panel-renderer,
+yt-live-chat-renderer #action-panel,
+yt-reaction-control-panel-overlay,
+yt-reaction-control-panel-overlay-view-model,
+yt-reaction-control-panel-view-model,
+yt-live-chat-viewer-engagement-message-renderer,
+yt-live-chat-ticker-renderer,
+yt-live-chat-text-message-renderer[is-deleted],
+yt-live-chat-legacy-paid-message-renderer[is-deleted],
+yt-live-chat-header-renderer,
+yt-live-chat-moderation-message-renderer,
+yt-live-chat-message-renderer,
+yt-live-chat-message-input-renderer,
+yt-live-chat-text-message-renderer #author-photo,
+yt-live-chat-paid-message-renderer #author-photo,
+yt-live-chat-legacy-paid-message-renderer #author-photo {
+    display: none !important;
+}
+
+/* 1. Membuat background utama tembus pandang */
+yt-live-chat-renderer,
+yt-live-chat-app {
+    /* background-color: transparent !important; */
+    background-color: blue;
+    /* border: 2px solid red; */
+}
+
+
+
+/* 3. Membuat background tiap pesan transparan */
+yt-live-chat-text-message-renderer {
+    background-color: transparent !important;
+}
+
+/* 4. Mengatur warna dasar teks agar terlihat di OBS (misal: putih dengan outline hitam) */
+#author-name, #message {
+    color: red !important;
+    text-shadow: 2px 2px 0px #000, -2px -2px 0px #000, 2px -2px 0px #000, -2px 2px 0px #000 !important;
+    font-family: 'Arial', sans-serif;
+    font-size: 18px !important;
+}
